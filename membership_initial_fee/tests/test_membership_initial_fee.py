@@ -2,10 +2,10 @@
 # Copyright 2017 Tecnativa - David Vidal
 # License AGPL-3 - See https://www.gnu.org/licenses/agpl-3.0
 
-from odoo.tests import common
+from odoo.tests import TransactionCase
 
 
-class TestMembershipInitialFee(common.SavepointCase):
+class TestMembershipInitialFee(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
